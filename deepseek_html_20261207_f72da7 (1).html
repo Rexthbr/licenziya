@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Документы для лицензирования ВПХОПО</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .accordion-container {
+            width: 100%;
+            max-width: 800px;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            padding: 30px;
+        }
+
+        .accordion-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a2b4a;
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #4a90d9;
+        }
+
+        .accordion-item {
+            border: 1px solid #e1e8ed;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .accordion-item:hover {
+            box-shadow: 0 4px 15px rgba(74, 144, 217, 0.15);
+        }
+
+        .accordion-header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 22px;
+            background: #f8fafc;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a2b4a;
+            text-align: left;
+            transition: background 0.3s ease, color 0.3s ease;
+            gap: 15px;
+        }
+
+        .accordion-header:hover {
+            background: #eef4fb;
+        }
+
+        .accordion-header.active {
+            background: linear-gradient(135deg, #4a90d9 0%, #357abd 100%);
+            color: #ffffff;
+        }
+
+        .accordion-header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex: 1;
+        }
+
+        .accordion-icon-img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            flex-shrink: 0;
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 4px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .accordion-header-text {
+            flex: 1;
+        }
+
+        .accordion-toggle-icon {
+            font-size: 20px;
+            font-weight: 700;
+            color: #4a90d9;
+            transition: transform 0.35s ease, color 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .accordion-header.active .accordion-toggle-icon {
+            color: #ffffff;
+        }
+
+        .accordion-toggle-icon.open {
+            transform: rotate(45deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            background: #ffffff;
+        }
+
+        .accordion-content-inner {
+            padding: 20px 22px 22px 84px;
+            font-size: 15px;
+            line-height: 1.7;
+            color: #4a5568;
+        }
+
+        .accordion-content-inner p {
+            margin-bottom: 14px;
+        }
+
+        .accordion-content-inner p:last-child {
+            margin-bottom: 0;
+        }
+
+        .accordion-content-inner ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .accordion-content-inner ul li {
+            position: relative;
+            padding: 8px 0 8px 28px;
+            border-bottom: 1px dashed #e9edf2;
+        }
+
+        .accordion-content-inner ul li:last-child {
+            border-bottom: none;
+        }
+
+        .accordion-content-inner ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            color: #4a90d9;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .accordion-content-inner .subheading {
+            font-weight: 700;
+            color: #1a2b4a;
+            margin-top: 16px;
+            margin-bottom: 6px;
+        }
+
+        @media (max-width: 600px) {
+            .accordion-container {
+                padding: 20px 15px;
+            }
+
+            .accordion-title {
+                font-size: 18px;
+            }
+
+            .accordion-header {
+                padding: 14px 16px;
+                font-size: 14px;
+            }
+
+            .accordion-icon-img {
+                width: 36px;
+                height: 36px;
+            }
+
+            .accordion-content-inner {
+                padding: 16px 16px 16px 16px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="accordion-container">
+    <h1 class="accordion-title">Документы для лицензирования ВПХОПО</h1>
+
+    <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false">
+            <span class="accordion-header-left">
+                <img src="1.PNG" alt="Иконка документа 1" class="accordion-icon-img">
+                <span class="accordion-header-text">1. Заявление</span>
+            </span>
+            <span class="accordion-toggle-icon">+</span>
+        </button>
+        <div class="accordion-content">
+            <div class="accordion-content-inner">
+                <p>Форма заявления установлена в Приложении 1 к Регламенту Ростехнадзора о лицензировании № 454. Заявление подписывает руководитель организации. Если он уполномочил на подписание другого сотрудника, необходимо приложить копию доверенности.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <button class="accordion-header" aria-expanded="false">
+            <span class="accordion-header-left">
+                <img src="2.PNG" alt="Иконка документа 2" class="accordion-icon-img">
+                <span class="accordion-header-text">2. Сведения, подтверждающие выполнение лицензионных требований</span>
+            </span>
+            <span class="accordion-toggle-icon">+</span>
+        </button>
+        <div class="accordion-content">
+            <div class="accordion-content-inner">
+                <p class="subheading">Справка с реквизитами:</p>
+                <ul>
+                    <li>Документов, подтверждающих права на земельные участки, здания и сооружения, на которых эксплуатируется ОПО: право собственности, аренды или иное законное право.</li>
+                    <li>Актов ввода в эксплуатацию зданий и сооружений; если оформление таких актов не требуется — реквизиты регистрации положительных заключений ЭПБ.</li>
+                    <li>Деклараций и сертификатов соответствия техустройств требованиям техрегламентов; при их отсутствии — реквизитов положительных заключений экспертиз промбезопасности.</li>
+                    <li>Документов, подтверждающих аттестацию работников в области промбезопасности, включая руководителя организации - соискателя лицензии.</li>
+                    <li>Деклараций промышленной безопасности (если имеются).</li>
+                    <li>Страховых полисов обязательного страхования гражданской ответственности за причинение вреда в результате аварии на объекте.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const headers = document.querySelectorAll('.accordion-header');
+
+        headers.forEach(function (header) {
+            header.addEventListener('click', function () {
+                const content = this.nextElementSibling;
+                const toggleIcon = this.querySelector('.accordion-toggle-icon');
+                const isOpen = content.classList.contains('open');
+
+                // Закрываем все открытые вкладки
+                document.querySelectorAll('.accordion-content.open').forEach(function (openContent) {
+                    openContent.classList.remove('open');
+                    openContent.style.maxHeight = null;
+                });
+                document.querySelectorAll('.accordion-header.active').forEach(function (activeHeader) {
+                    activeHeader.classList.remove('active');
+                    activeHeader.setAttribute('aria-expanded', 'false');
+                });
+                document.querySelectorAll('.accordion-toggle-icon.open').forEach(function (openIcon) {
+                    openIcon.classList.remove('open');
+                });
+
+                // Если текущая вкладка была закрыта — открываем её
+                if (!isOpen) {
+                    this.classList.add('active');
+                    this.setAttribute('aria-expanded', 'true');
+                    content.classList.add('open');
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    toggleIcon.classList.add('open');
+                }
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
